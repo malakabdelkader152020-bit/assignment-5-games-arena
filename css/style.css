@@ -1,0 +1,250 @@
+body {
+  font-family: "Chakra Petch", sans-serif;
+  background-color: #0b0e13;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: #fff;
+}
+
+.title {
+  font-family: "Russo One", sans-serif;
+}
+
+.text-neon {
+  color: #c8f31d !important;
+}
+
+.bg-neon {
+  background-color: #c8f31d;
+}
+
+/* navbar */
+.logo {
+  color: #c8f31d !important;
+}
+
+.logo:hover {
+  text-shadow: 0 0 10px #c8f31d, 0 0 25px #c8f31d;
+}
+
+.navbar .nav-link,
+.nav-icon {
+  color: #fff;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active,
+.nav-icon:hover {
+  color: #c8f31d !important;
+}
+
+/* buttons */
+.btn-neon {
+  background-color: #c8f31d;
+  color: #000;
+  font-weight: 600;
+}
+
+.btn-outline-neon {
+  border: 2px solid #c8f31d;
+  color: #c8f31d;
+  font-weight: 600;
+}
+
+.btn-neon:hover,
+.btn-outline-neon:hover {
+  background-color: #c8f31d;
+  color: #000;
+  box-shadow: 0 0 20px #c8f31d;
+}
+
+.btn-arrow {
+  width: 65px;
+  height: 65px;
+  border: 2px solid #555;
+  color: #fff;
+}
+
+.btn-arrow:hover {
+  border-color: #c8f31d;
+  color: #c8f31d;
+}
+
+/* hero */
+.hero {
+  min-height: 100vh;
+  padding: 120px 0 80px;
+  background: linear-gradient(#0b0e13e6, #0b0e13e6), url(../images/dota-2-international.jpg) center/cover;
+}
+
+.hero-img {
+  border: 5px solid #c8f31d;
+}
+
+.players {
+  bottom: -25px;
+  left: -25px;
+}
+
+/* titles with neon lines */
+.small-title {
+  letter-spacing: 4px;
+}
+
+.small-title::before,
+.small-title::after {
+  content: "";
+  display: inline-block;
+  width: 70px;
+  height: 3px;
+  background-color: #c8f31d;
+  vertical-align: middle;
+  margin: 0 15px;
+}
+
+/* games */
+.game-img {
+  width: 100%;
+  height: 380px;
+  object-fit: cover;
+  transition: 0.5s;
+}
+
+.game-info {
+  background: linear-gradient(transparent, #000);
+  transform: translateY(100%);
+  transition: 0.4s;
+}
+
+.game:hover .game-info {
+  transform: translateY(0);
+}
+
+.game:hover .game-img {
+  transform: scale(1.1);
+}
+
+/* what we do */
+.box {
+  min-height: 300px;
+}
+
+.box:hover {
+  border-color: #c8f31d !important;
+}
+
+.box:hover .icon {
+  background-color: #c8f31d;
+  color: #000 !important;
+}
+
+.icon {
+  width: 80px;
+  padding: 18px 0;
+  font-size: 30px;
+  background-color: #1e293b;
+  transition: 0.3s;
+}
+
+.box-img {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  transition: 0.5s;
+}
+
+.box-img:hover {
+  transform: scale(1.1);
+}
+
+/* images slider */
+.logos {
+  background: radial-gradient(ellipse, #c8f31dbb, #c8f31d33 45%, transparent 70%);
+}
+
+.slide-row {
+  width: max-content;
+  animation: move 40s linear infinite;
+}
+
+.slide-row.reverse {
+  animation-direction: reverse;
+}
+
+.slide-row img {
+  width: 120px;
+  height: 120px;
+  object-fit: cover;
+  border-radius: 12px;
+  transition: 0.3s;
+}
+
+.slide-row img:hover {
+  transform: scale(1.1);
+}
+
+@keyframes move {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* team */
+.member img {
+  height: 280px;
+  object-fit: cover;
+  filter: brightness(0.4);
+  transition: 0.5s;
+}
+
+.member:hover img {
+  filter: brightness(1);
+  transform: scale(1.05);
+}
+
+.member-icons {
+  background: linear-gradient(transparent, #000);
+  transform: translateY(100%);
+  transition: 0.4s;
+}
+
+.member:hover .member-icons {
+  transform: translateY(0);
+}
+
+.member:hover {
+  border-color: #c8f31d !important;
+}
+
+/* contact */
+.contact-card {
+  background-color: #1e2939;
+}
+
+.circle {
+  width: 80px;
+  height: 80px;
+  flex-shrink: 0;
+}
+
+.community {
+  background: linear-gradient(90deg, #c8f31d, #22dd77);
+}
+
+.social {
+  width: 60px;
+  height: 60px;
+  transition: 0.3s;
+}
+
+.social:hover {
+  color: #c8f31d !important;
+  transform: translateY(-5px);
+}
+
+@media (max-width: 991px) {
+  .players {
+    left: 15px;
+  }
+}
